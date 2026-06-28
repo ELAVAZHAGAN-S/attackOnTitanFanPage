@@ -369,7 +369,7 @@ export default function CinematicScenes() {
                         <p className="mb-5 text-xs font-bold tracking-[1em] text-white/60">
                             YEAR 845
                         </p>
-                        <h1 className="text-[clamp(2rem,12vw,5rem)] uppercase tracking-[0.18em] text-white" style={{ fontFamily: "var(--font-bebas)" }}>
+                        <h1 className="text-[clamp(1rem,12vw,5rem)] uppercase tracking-[0.18em] text-white" style={{ fontFamily: "var(--font-bebas)" }}>
                             SHIGANSHINA
                         </h1>
                         <div className="h-0.5 w-80 bg-linear-to-r from-transparent via-white to-transparent transform -translate-y-3" />
@@ -410,7 +410,7 @@ export default function CinematicScenes() {
 
                         <div className="overflow-hidden">
                             <h2
-                                className="reveal-line text-6xl leading-[0.9] text-white"
+                                className="reveal-line text-[clamp(1rem,12vw,5rem)] leading-[0.9] text-white"
                                 style={{ fontFamily: "var(--font-bebas)" }}
                             >
                                 THE FALL OF SHIGANSHINA
@@ -463,7 +463,7 @@ export default function CinematicScenes() {
 
                         <div className="overflow-hidden">
                             <h2
-                                className="reveal-line-2 mt-3 text-6xl leading-[0.9] text-white"
+                                className="reveal-line-2 mt-3 text-[clamp(1rem,12vw,5rem)] leading-[0.9] text-white"
                                 style={{ fontFamily: "var(--font-bebas)" }}
                             >
                                 AN IMPOSSIBLE
@@ -519,7 +519,7 @@ export default function CinematicScenes() {
 
                         <div className="overflow-hidden">
                             <h2
-                                className="reveal-line-2 mt-3 text-6xl leading-[0.9] text-white"
+                                className="reveal-line-2 mt-3 text-[clamp(1rem,12vw,5rem)] leading-[0.9] text-white"
                                 style={{ fontFamily: "var(--font-bebas)" }}
                             >
                                 A WORLD
@@ -595,13 +595,23 @@ export default function CinematicScenes() {
                 </p>
 
                 <div className="flex gap-4">
-                    <button className="trailer-btn">
+                    <a
+                        href="https://www.youtube.com/results?search_query=Attack+on+Titan+Official+Trailer"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="trailer-btn"
+                    >
                         WATCH TRAILER
-                    </button>
+                    </a>
 
-                    <button className="season-btn">
-                        START SEASON 1
-                    </button>
+                    <a
+                        href="https://www.crunchyroll.com/series/GR751KNZY/attack-on-titan"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="season-btn"
+                    >
+                        WATCH S1E1
+                    </a>
                 </div>
             </div>
         </div>
